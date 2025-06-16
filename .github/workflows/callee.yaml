@@ -1,0 +1,9 @@
+name: Callee Workflow
+on:
+  workflow_call:
+jobs:
+  print-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Hello World
+        run: echo "hello-world"
