@@ -1,6 +1,7 @@
 name: Caller Workflow
 on:
-  workflow_dispatch:
+  pull_request:
+
 jobs:
   call-callee:
     uses: ./.github/workflows/callee.yaml

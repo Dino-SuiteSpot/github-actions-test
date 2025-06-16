@@ -1,8 +1,20 @@
 name: Callee Workflow
 on:
   workflow_call:
+    inputs:
+      message:
+        description: "Message to print"
+        type: string
+        required: true
+        default: "hello-world"
 jobs:
   print-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Hello World
+        run: echo "hello-world"
+
+  print-hello-2:
     runs-on: ubuntu-latest
     steps:
       - name: Print Hello World
