@@ -1,12 +1,6 @@
 name: Callee Workflow
 on:
   workflow_call:
-    inputs:
-      message:
-        description: "Message to print"
-        type: string
-        required: true
-        default: "hello-world"
 jobs:
   print-hello:
     runs-on: ubuntu-latest
